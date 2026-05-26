@@ -1,0 +1,39 @@
+body{
+    font-family: Arial, sans-serif;
+}
+
+table{
+    border-collapse: collapse;
+    width: 800px;
+}
+
+th, td{
+    border: 1px solid gray;
+    padding: 12px;
+    text-align: center;
+}
+
+thead th{
+    background-color: #f0f0f0;
+}
+
+.matematicas{
+    background-color: red;
+}
+
+.lengua{
+    background-color: brown;
+}
+
+.informatica{
+    background-color: yellow;
+}
+
+.efisica{
+    background-color: pink;
+}
+
+.recreo{
+    background-color: green;
+    color: white;
+}

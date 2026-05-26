@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabla de Evaluacion</title>
+    <style>
+        table{
+            border-collapse: collapse;
+        }
+
+        th, td{
+            border: 1px solid gray;
+            padding: 10px 10px;
+        }
+
+        .aprobados{
+            background-color: green;
+        }
+
+        .suspendidos{
+            background-color: red;
+        }
+
+        .curso{
+            text-align: left;
+        }
+
+        h2{
+            font-family: Arial, sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <h2>TABLA DE EVALUACIONES</h2>
+    <table>
+     <thead>
+            <tr>
+                <th rowspan="2"></th>
+                <th colspan="2">1° Eval</th>
+                <th colspan="2">2° Eval</th>
+                <th colspan="2">3° Eval</th>
+            </tr>
+            <tr>
+                <th class="aprobados">Aprobados</th>
+                <th class="suspendidos">Suspendidos</th>
+                <th class="aprobados">Aprobados</th>
+                <th class="suspendidos">Suspendidos</th>
+                <th class="aprobados">Aprobados</th>
+                <th class="suspendidos">Suspendidos</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td class="curso">Informática</td>
+                <td>20</td>
+                <td>2</td>
+                <td>19</td>
+                <td>3</td>
+                <td>22</td>
+                <td>0</td>
+            </tr>
+            <tr>
+                <td class="curso">Matemáticas</td>
+                <td>10</td>
+                <td>12</td>
+                <td>15</td>
+                <td>7</td>
+                <td>12</td>
+                <td>10</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
